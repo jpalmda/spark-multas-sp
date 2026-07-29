@@ -1,0 +1,4 @@
+dados_brutos/
+resultados/
+__pycache__/
+*.pyc
